@@ -2,7 +2,7 @@
 
 Taskie is a unified full-stack MERN task workspace packaged for a **single Vercel deployment**. The React + Material UI frontend, Vite dev server, and Express + Mongoose API (`client/lib` and `client/api/index.js`) live together inside `client/`.
 
-## App Link: https://taskie-five.vercel.app/
+App Link: https://taskie-five.vercel.app/
 
 ## Features
 
